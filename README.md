@@ -16,4 +16,4 @@ Build a reproducible, statistically sound machine learning pipeline that predict
 8. **Evaluation and interpretation:** performance, calibration, and feature importance.
 9. **Results and conclusions:** compare checkpoints, explain key factors, and document limitations.
 
-`recommendations.docx` has recommendations and extra insight for these steps. It is not a finalized design, so ask before treating its suggestions as decisions.
+`recommendations.docx` has recommendations and extra insight for these steps. **It is not a finalized design**.
